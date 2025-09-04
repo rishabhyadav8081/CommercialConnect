@@ -4,7 +4,7 @@ const Footer2 = () => {
   return (
     <div className="flex flex-col md:flex-row p-10 gap-10 md:gap-15">
       {/* Left Box */}
-      <div className="w-full md:w-[390px] h-[250px] md:h-[400px] overflow-auto rounded-4xl bg-[white] p-5 text-black">
+      <div className="w-full lg:w-[520px] h-[250px] md:h-[400px] overflow-auto rounded-4xl bg-[white] p-5 text-black">
         {" "}
       </div>
 

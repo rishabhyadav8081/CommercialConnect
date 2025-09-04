@@ -1,10 +1,10 @@
 import React from "react";
-
 const Home = () => {
   return (
     <div className="flex flex-col md:flex-row h-auto md:h-screen p-5 md:p-10 gap-5">
       {/* Sidebar */}
-      <div className="p-5 w-full md:w-3/10 bg-[blue] rounded-4xl overflow-auto flex flex-col gap-7 pt-10 md:pt-30 text-3xl md:text-5xl font-extrabold">
+      <div className="p-5 w-full md:w-3/10 bg-[blue] rounded-4xl overflow-auto flex flex-col gap-7 pt-10 md:pt-10 text-3xl md:text-5xl font-extrabold">
+      <img src='https://base-infra.com/assets/cc-h1YjmG5o.png'></img>
         <p className="hover:text-green-400 transition-colors duration-300">About</p>
         <hr />
         <p className="hover:text-green-400 transition-colors duration-300">Events</p>
@@ -62,16 +62,21 @@ const Home = () => {
 
         {/* Values Section */}
         <div className="pt-10 grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <div className="h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-20 md:pt-50">
-            Learn by Doing This value encourages action, experimentation, and learning from real-world practice rather than relying solely on theory.
+        
+          <div className=" flex flex-col items-center h-[300px] bg-[white] text-black rounded-4xl text-end pr-5  pt-5">
+          <img src="https://cdn.prod.website-files.com/684933c2f79fbc8094062e06/6864719ede03173394ad62df_Frame%2016.png" alt="" />
+            <div>Learn by Doing This value encourages action, experimentation, and learning from real-world practice rather than relying solely on theory.</div>
           </div>
-          <div className="h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-20 md:pt-50">
+          <div className="flex flex-col items-center  h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-5">
+          <img src="https://cdn.prod.website-files.com/684933c2f79fbc8094062e06/6864719e607124f04c0dea19_Frame%2013.png" alt="" />
             Sharing Knowledge This value encourages action, experimentation, and learning from real-world practice rather than relying solely on theory.
           </div>
-          <div className="h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-20 md:pt-50">
+          <div className="flex flex-col items-center h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-5">
+          <img src="https://cdn.prod.website-files.com/684933c2f79fbc8094062e06/6864719ebe5f9b72fe4279bc_Frame%2014.png" alt="" />
             Build with Others This value encourages action, experimentation, and learning from real-world practice rather than relying solely on theory.
           </div>
-          <div className="h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-20 md:pt-50">
+          <div className="flex flex-col items-center h-[300px] bg-[white] text-black rounded-4xl text-end pr-5 pl-10 pt-5">
+          <img src="https://cdn.prod.website-files.com/684933c2f79fbc8094062e06/6864719e7b55dab3114d5ba3_Frame%2015.png" alt="" />
             Celebrate progress This value encourages action, experimentation, and learning from real-world practice rather than relying solely on theory.
           </div>
         </div>
